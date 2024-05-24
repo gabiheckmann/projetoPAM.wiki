@@ -10,11 +10,12 @@
 
 ## Localização dos estabelecimentos desejados: 
 ![far](https://github.com/gabiheckmann/projetoPAM/assets/151835091/2f5c99ca-4822-473c-8bea-fd0ef1a4f847)<br>
-<p> 
+<p> Ao clicar em alguma das opções, o local irá aparecer em formato de ícone no mapa</P>
 
 ## Dados fornecidos ao usuário: 
 ![dados](https://github.com/gabiheckmann/projetoPAM/assets/151835091/8b0f8685-b56d-4230-a6e5-3b9155a58cd5)
-![dados3](https://github.com/gabiheckmann/projetoPAM/assets/151835091/dc60444f-a4f0-4352-8161-36c2d81f3467)
+![dados3](https://github.com/gabiheckmann/projetoPAM/assets/151835091/dc60444f-a4f0-4352-8161-36c2d81f3467)<br>
+<p> Ao  clicar em algum dos ícones, o usuário terá acesso a detrminadas informações do local, incluindo:Nome do Estabelecimento, Endereço, Horário de atendimento, Meios de contato. Podendo também ser redirecionado ao aplicativo "GoogleMaps" para traçar rotas.</p>
 
 
 
