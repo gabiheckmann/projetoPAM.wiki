@@ -14,8 +14,8 @@ Impacta também no comercio local, promovendo estabelecimentos propios da regiã
 O projeto além disso contribui para a saúde dos usuários, fornecendo informações básicas para a higiene, como os banheiros e duchas, e  mostrando a localização de farmácias .</p>
 
 <h3>Referências</h3>
-75% usam apps de mobilidade por se sentirem mais seguros. Disponível em: <https://newsroom.br.paypal-corp.com/75-usam-apps-de-mobilidade-por-se-sentirem-mais-seguros#:~:text=Trata%2Dse%20de%20uma%20revolu%C3%A7%C3%A3o,vista%20dos%20desafios%20de%20mobilidade>. Acesso em: 23 maio. 2024.
-<br>
+75% usam apps de mobilidade por se sentirem mais seguros. Disponível em: https://newsroom.br.paypal-corp.com/75-usam-apps-de-mobilidade-por-se-sentirem-mais-seguros#:~:text=Trata%2Dse%20de%20uma%20revolu%C3%A7%C3%A3o,vista%20dos%20desafios%20de%20mobilidade. Acesso em: 23 maio. 2024.
+<br><br>
 
 Pesquisa revela que Nove em cada 10 brasileiros já visitaram a praia ao menos uma vez na vida. Disponível em: <https://noticiasdaspraias.com/2023/01/29/pesquisa-revela-que-nove-em-cada-10-brasileiros-ja-visitaram-a-praia-ao-menos-uma-vez-na-vida/>. Acesso em: 23 maio. 2024.
 
