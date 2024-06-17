@@ -19,6 +19,12 @@ O projeto além disso contribui para a saúde dos usuários, fornecendo informa�
 
 Pesquisa revela que Nove em cada 10 brasileiros já visitaram a praia ao menos uma vez na vida. Disponível em: <https://noticiasdaspraias.com/2023/01/29/pesquisa-revela-que-nove-em-cada-10-brasileiros-ja-visitaram-a-praia-ao-menos-uma-vez-na-vida/>. Acesso em: 23 maio. 2024.
 
+Testando o App:
+
+https://github.com/gabiheckmann/projetoPAM/assets/150261902/03f47d8a-7812-4d41-9449-eb0608db5b5e
+
+
+
 ‌
 
 ‌
